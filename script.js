@@ -10,3 +10,4 @@ cvUpload.addEventListener("change", () => {
     cvStatus.style.color = "red";
   }
 });
+// bla bla
